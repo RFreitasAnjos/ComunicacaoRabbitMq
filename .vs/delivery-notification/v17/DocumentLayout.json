@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|c:\\users\\r.freitas.dos.anjos\\onedrive - avanade\\documents\\sistemas distribuidos\\delivery-notification\\notificationservice\\messaging\\rabbitconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|solutionrelative:notificationservice\\messaging\\rabbitconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A066D6A-DA06-4C64-8E92-60678EDC9E97}|OrderService\\OrderService.csproj|c:\\users\\r.freitas.dos.anjos\\onedrive - avanade\\documents\\sistemas distribuidos\\delivery-notification\\orderservice\\messaging\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A066D6A-DA06-4C64-8E92-60678EDC9E97}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\messaging\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|c:\\users\\r.freitas.dos.anjos\\onedrive - avanade\\documents\\sistemas distribuidos\\delivery-notification\\notificationservice\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|solutionrelative:notificationservice\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|c:\\users\\r.freitas.dos.anjos\\onedrive - avanade\\documents\\sistemas distribuidos\\delivery-notification\\notificationservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|solutionrelative:notificationservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|c:\\users\\r.freitas.dos.anjos\\onedrive - avanade\\documents\\sistemas distribuidos\\delivery-notification\\notificationservice\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E157C06A-D584-404A-8028-6C1A6D29AD32}|NotificationService\\NotificationService.csproj|solutionrelative:notificationservice\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RabbitConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Messaging\\RabbitConsumerService.cs",
+              "RelativeDocumentMoniker": "NotificationService\\Messaging\\RabbitConsumerService.cs",
+              "ToolTip": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Messaging\\RabbitConsumerService.cs*",
+              "RelativeToolTip": "NotificationService\\Messaging\\RabbitConsumerService.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:57:01.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "NotificationService\\Hubs\\NotificationHub.cs",
+              "ToolTip": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Hubs\\NotificationHub.cs*",
+              "RelativeToolTip": "NotificationService\\Hubs\\NotificationHub.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:55:28.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "NotificationService\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "NotificationService\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:51:48.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "NotificationService\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\NotificationService\\Models\\Notification.cs",
+              "RelativeToolTip": "NotificationService\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:48:57.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RabbitPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\OrderService\\Messaging\\RabbitPublisher.cs",
+              "RelativeDocumentMoniker": "OrderService\\Messaging\\RabbitPublisher.cs",
+              "ToolTip": "C:\\Users\\r.freitas.dos.anjos\\OneDrive - Avanade\\Documents\\Sistemas Distribuidos\\delivery-notification\\OrderService\\Messaging\\RabbitPublisher.cs*",
+              "RelativeToolTip": "OrderService\\Messaging\\RabbitPublisher.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:05:02.894Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
